@@ -1,0 +1,23 @@
+# Keil MDK 编译产物
+*.o *.d *.axf *.hex *.bin *.map *.lst *.sct
+MDK-ARM/
+Objects/
+Listings/
+*.uvguix.*
+*.bak *.bak_*
+
+# 编辑器 / 系统
+.vscode/
+.idea/
+.vs/
+.DS_Store
+Thumbs.db
+
+# 第三方生成代码（本仓库只收录自研部分）
+Drivers/
+Middlewares/
+LVGL/
+Core/
+
+# 本地私有配置（若另行创建）
+app_config_local.h
